@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Notícias</title>
+  <link rel="stylesheet" href="../../assets/css/CDN.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <div class="search-icon" onclick="toggleSearch()">
+        🔍
+      </div>
+      <div class="site-name" id="siteName">Informando pra proteger</div>
+      <input
+        type="text"
+        placeholder="Pesquisar..."
+        class="search-bar"
+        id="searchBar"
+        onblur="hideSearch()"
+      />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Páginas</a></li>
+        <li><a href="#">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-container">
+      <h2>Cadastro de Notícias e Alertas</h2>
+      <form>
+        <label for="titulo">Título Da Notícia</label>
+        <input type="text" id="titulo" name="titulo" required />
+
+        <label for="descricao">Descrição Da Notícia</label>
+        <textarea id="descricao" name="descricao" required></textarea>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="data">Data de Publicação</label>
+            <input type="date" id="data" name="data" required />
+          </div>
+
+          <div class="form-group">
+            <label>Tipo de Alerta</label>
+            <div class="radio-group">
+              <label><input type="radio" name="tipo" value="alerta" /> Alerta de Segurança</label>
+              <label><input type="radio" name="tipo" value="dica" /> Dica de Segurança</label>
+              <label><input type="radio" name="tipo" value="geral" /> Notícia Geral</label>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-enviar">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    const siteName = document.getElementById('siteName');
+    const searchBar = document.getElementById('searchBar');
+
+    function toggleSearch() {
+      siteName.style.display = 'none';
+      searchBar.classList.add('active');
+      searchBar.focus();
+    }
+
+    function hideSearch() {
+      searchBar.classList.remove('active');
+      siteName.style.display = 'block';
+    }
+  </script>
+  <script src="../../assets/js/admin.js"></script>
+</body>
+</html>

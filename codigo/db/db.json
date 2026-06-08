@@ -1,0 +1,396 @@
+{
+  "dicas": [
+    {
+      "id": "11",
+      "titulo": "Cuidado com Phishing",
+      "descricao": "Nunca clique em links suspeitos recebidos por e-mail ou mensagem. Verifique sempre o endereço do remetente.",
+      "categoria": "Golpes"
+    },
+    {
+      "id": "12",
+      "titulo": "Golpes em Redes Sociais",
+      "descricao": "Desconfie de mensagens de amigos pedindo dinheiro ou ajuda urgente. Confirme antes de agir.",
+      "categoria": "Golpes"
+    },
+    {
+      "id": "13",
+      "titulo": "Sites Falsos",
+      "descricao": "Confira se o site tem HTTPS e desconfie de promoções boas demais para ser verdade.",
+      "categoria": "Golpes"
+    },
+    {
+      "id": "14",
+      "titulo": "Ligações Falsas",
+      "descricao": "Golpistas fingem ser de bancos ou empresas conhecidas. Nunca informe seus dados pessoais por telefone.",
+      "categoria": "Golpes"
+    },
+    {
+      "id": "21",
+      "titulo": "Use Autenticação de Dois Fatores",
+      "descricao": "Ative a verificação em duas etapas para aumentar a proteção de suas contas.",
+      "categoria": "Segurança"
+    },
+    {
+      "id": "22",
+      "titulo": "Senhas Fortes e Únicas",
+      "descricao": "Use senhas diferentes para cada serviço e utilize um gerenciador de senhas.",
+      "categoria": "Segurança"
+    },
+    {
+      "id": "23",
+      "titulo": "Atualize seus Dispositivos",
+      "descricao": "Mantenha sistemas e aplicativos sempre atualizados para evitar vulnerabilidades.",
+      "categoria": "Segurança"
+    },
+    {
+      "id": "24",
+      "titulo": "Não compartilhe Wi-Fi com desconhecidos",
+      "descricao": "Evite compartilhar sua rede doméstica com pessoas que você não conhece.",
+      "categoria": "Segurança"
+    },
+    {
+      "id": "31",
+      "titulo": "Revise Permissões de Aplicativos",
+      "descricao": "Desative permissões desnecessárias como localização ou microfone em apps que não precisam.",
+      "categoria": "Privacidade"
+    },
+    {
+      "id": "32",
+      "titulo": "Evite Publicar Informações Pessoais",
+      "descricao": "Não compartilhe documentos, localização em tempo real ou informações bancárias em redes sociais.",
+      "categoria": "Privacidade"
+    },
+    {
+      "id": "33",
+      "titulo": "Navegue em Modo Anônimo",
+      "descricao": "O modo anônimo ajuda a reduzir o rastreamento do seu histórico de navegação.",
+      "categoria": "Privacidade"
+    },
+    {
+      "id": "34",
+      "titulo": "Cuidado com apps de origem desconhecida",
+      "descricao": "Instale apenas aplicativos das lojas oficiais e verifique avaliações e permissões.",
+      "categoria": "Privacidade"
+    }
+  ],
+  "resumo_geral": {
+    "total_ataques": 452,
+    "alertas_criticos": 23,
+    "ultima_atualizacao": "2025-04-27T15:45:00"
+  },
+  "tipos_ataques": [
+    {
+      "id": "1",
+      "tipo": "DDoS",
+      "quantidade": 180
+    },
+    {
+      "id": "2",
+      "tipo": "Phishing",
+      "quantidade": 120
+    },
+    {
+      "id": "3",
+      "tipo": "Malware",
+      "quantidade": 90
+    },
+    {
+      "id": "4",
+      "tipo": "Ransomware",
+      "quantidade": 40
+    },
+    {
+      "id": "5",
+      "tipo": "Spyware",
+      "quantidade": 22
+    }
+  ],
+  "incidentes_recentes": [
+    {
+      "id": "1",
+      "data": "2025-04-27",
+      "tipo": "Phishing",
+      "status": "Em Análise"
+    },
+    {
+      "id": "2",
+      "data": "2025-04-26",
+      "tipo": "DDoS",
+      "status": "Resolvido"
+    },
+    {
+      "id": "3",
+      "data": "2025-04-26",
+      "tipo": "Malware",
+      "status": "Crítico"
+    }
+  ],
+  "origens_ataques": [
+    {
+      "id": "1",
+      "pais": "China",
+      "quantidade": 120,
+      "coordenadas": {
+        "lat": 35.8617,
+        "lng": 104.1954
+      }
+    },
+    {
+      "id": "2",
+      "pais": "Rússia",
+      "quantidade": 90,
+      "coordenadas": {
+        "lat": 61.524,
+        "lng": 105.3188
+      }
+    },
+    {
+      "id": "3",
+      "pais": "Brasil",
+      "quantidade": 50,
+      "coordenadas": {
+        "lat": -14.235,
+        "lng": -51.9253
+      }
+    },
+    {
+      "id": "4",
+      "pais": "Estados Unidos",
+      "quantidade": 60,
+      "coordenadas": {
+        "lat": 37.0902,
+        "lng": -95.7129
+      }
+    }
+  ],
+  "central_denuncias": {
+    "titulo": "Central de Denúncias",
+    "descricao": "Orientações de como denunciar golpes e links úteis para relato",
+    "como_denunciar": {
+      "titulo": "Como denunciar golpes",
+      "passos": [
+        "Reúna todas as informações e provas do golpe",
+        "Procure a delegacia mais próxima para fazer um boletim de ocorrência",
+        "Registre a denúncia no site da Polícia Civil do seu estado, se disponível",
+        "Recorra ao Procon se houver prejuízo financeiro"
+      ]
+    },
+    "links_uteis": [
+      {
+        "nome": "gov.br",
+        "url": "https://www.gov.br/"
+      },
+      {
+        "nome": "SaferNet",
+        "url": "https://www.safernet.org.br/"
+      },
+      {
+        "nome": "Procon",
+        "url": "https://www.procon.sp.gov.br/"
+      }
+    ],
+    "relato_anonimo": {
+      "titulo": "Relatos anônimos",
+      "descricao": "Envie abaixo seu relato anônimo",
+      "campo_texto": true,
+      "botao": {
+        "texto": "Enviar",
+        "acao": "enviarRelatoAnonimo"
+      }
+    }
+  },
+  "ferramentas": [
+    {
+      "id": "1",
+      "nome": "Mozilla Firefox",
+      "descricao": "O Mozilla Firefox é um navegador de código aberto renomado por seu foco em privacidade, extensibilidade e personalização.",
+      "recomendacao": "Recomendado para quem prioriza privacidade e deseja personalização.",
+      "categoria": "Navegador",
+      "link": "https://www.mozilla.org/pt-BR/firefox/new/"
+    },
+    {
+      "id": "2",
+      "nome": "Google Chrome",
+      "descricao": "O Google Chrome é um navegador rápido e amplamente utilizado, com excelente integração com os serviços Google.",
+      "recomendacao": "Ótima opção para usuários que utilizam serviços Google e buscam desempenho.",
+      "categoria": "Navegador",
+      "link": "https://www.google.com/chrome/"
+    },
+    {
+      "id": "3",
+      "nome": "Brave",
+      "descricao": "Navegador focado em privacidade, com bloqueio de rastreadores e sistema de recompensas.",
+      "recomendacao": "Perfeito para quem quer privacidade sem depender de extensões extras.",
+      "categoria": "Navegador",
+      "link": "https://brave.com/pt-br/"
+    },
+    {
+      "id": "4",
+      "nome": "Microsoft Edge",
+      "descricao": "Navegador baseado no Chromium, com boa integração ao Windows e compatibilidade com extensões do Chrome.",
+      "recomendacao": "Ideal para quem usa Windows e quer uma navegação rápida e eficiente.",
+      "categoria": "Navegador",
+      "link": "https://www.microsoft.com/pt-br/edge"
+    },
+    {
+      "id": "101",
+      "nome": "ProtonMail",
+      "descricao": "Serviço de e-mail criptografado, com foco extremo em privacidade.",
+      "recomendacao": "Para quem busca a máxima segurança nas comunicações por e-mail.",
+      "categoria": "Email Seguro",
+      "link": "https://proton.me/"
+    },
+    {
+      "id": "102",
+      "nome": "Tutanota",
+      "descricao": "E-mail seguro e de código aberto com criptografia de ponta a ponta.",
+      "recomendacao": "Alternativa robusta ao ProtonMail, com forte foco em privacidade.",
+      "categoria": "Email Seguro",
+      "link": "https://tutanota.com/"
+    },
+    {
+      "id": "103",
+      "nome": "StartMail",
+      "descricao": "E-mail privado com suporte a criptografia PGP e endereços anônimos.",
+      "recomendacao": "Ótima escolha para quem quer usar um e-mail próprio com segurança adicional.",
+      "categoria": "Email Seguro",
+      "link": "https://www.startmail.com/"
+    },
+    {
+      "id": "104",
+      "nome": "Mailfence",
+      "descricao": "Oferece e-mail criptografado junto com calendário e armazenamento seguro.",
+      "recomendacao": "Para quem quer uma solução completa, além do e-mail.",
+      "categoria": "Email Seguro",
+      "link": "https://mailfence.com/"
+    },
+    {
+      "id": "201",
+      "nome": "Bitwarden",
+      "descricao": "Gerenciador de senhas open source, seguro e com sincronização ilimitada gratuita.",
+      "recomendacao": "Melhor custo-benefício, seguro e confiável, ideal para qualquer usuário.",
+      "categoria": "Gerenciador de Senhas",
+      "link": "https://bitwarden.com/"
+    },
+    {
+      "id": "202",
+      "nome": "1Password",
+      "descricao": "Gerenciador de senhas intuitivo, com vastos recursos e suporte multiplataforma.",
+      "recomendacao": "Recomendado para quem busca facilidade de uso com recursos avançados.",
+      "categoria": "Gerenciador de Senhas",
+      "link": "https://1password.com/"
+    },
+    {
+      "id": "203",
+      "nome": "Dashlane",
+      "descricao": "Gerenciador de senhas com VPN integrada e monitoramento da dark web.",
+      "recomendacao": "Ideal para quem quer segurança completa, além do gerenciamento de senhas.",
+      "categoria": "Gerenciador de Senhas",
+      "link": "https://www.dashlane.com/"
+    },
+    {
+      "id": "204",
+      "nome": "NordPass",
+      "descricao": "Gerenciador de senhas com criptografia avançada, desenvolvido pela equipe da NordVPN.",
+      "recomendacao": "Bom para quem busca simplicidade e segurança robusta.",
+      "categoria": "Gerenciador de Senhas",
+      "link": "https://nordpass.com/"
+    },
+    {
+      "nome": "uBlock Origin",
+      "descricao": "Bloqueador de anúncios e rastreadores de código aberto, leve e eficiente.",
+      "recomendacao": "Altamente recomendado para quem quer uma navegação limpa e segura.",
+      "link": "https://ublockorigin.com/",
+      "categoria": "Extensão de Privacidade",
+      "id": "301"
+    },
+    {
+      "id": "302",
+      "nome": "Privacy Badger",
+      "descricao": "Bloqueia rastreadores automaticamente com base no comportamento deles.",
+      "recomendacao": "Ideal para quem quer proteção automática contra rastreamento.",
+      "categoria": "Extensão de Privacidade",
+      "link": "https://privacybadger.org/"
+    },
+    {
+      "id": "303",
+      "nome": "Ghostery",
+      "descricao": "Permite visualizar e bloquear rastreadores, além de otimizar a velocidade das páginas.",
+      "recomendacao": "Perfeito para quem quer controle total sobre rastreadores.",
+      "categoria": "Extensão de Privacidade",
+      "link": "https://www.ghostery.com/"
+    },
+    {
+      "id": "304",
+      "nome": "HTTPS Everywhere",
+      "descricao": "Força conexões HTTPS automaticamente, protegendo contra espionagem e censura.",
+      "recomendacao": "Essencial para garantir conexões criptografadas sempre que possível.",
+      "categoria": "Extensão de Privacidade",
+      "link": "https://eff.org/https-everywhere"
+    },
+    {
+      "id": "401",
+      "nome": "NordVPN",
+      "descricao": "VPN com alta segurança, velocidade e vasta rede de servidores.",
+      "recomendacao": "Equilíbrio perfeito entre segurança, velocidade e funcionalidades extras.",
+      "categoria": "VPN",
+      "link": "https://nordvpn.com/"
+    },
+    {
+      "id": "402",
+      "nome": "ExpressVPN",
+      "descricao": "VPN extremamente rápida, confiável e com foco em privacidade.",
+      "recomendacao": "Ideal para streaming e downloads rápidos, mantendo segurança robusta.",
+      "categoria": "VPN",
+      "link": "https://www.expressvpn.com/"
+    },
+    {
+      "id": "403",
+      "nome": "Surfshark",
+      "descricao": "VPN com conexões ilimitadas e ótimo custo-benefício.",
+      "recomendacao": "Perfeita para quem tem muitos dispositivos ou uma família inteira conectada.",
+      "categoria": "VPN",
+      "link": "https://surfshark.com/"
+    },
+    {
+      "id": "404",
+      "nome": "ProtonVPN",
+      "descricao": "VPN da mesma equipe do ProtonMail, com forte foco em privacidade e segurança.",
+      "recomendacao": "Ótima opção para quem já usa outros serviços Proton e prioriza privacidade.",
+      "categoria": "VPN",
+      "link": "https://protonvpn.com/"
+    },
+    {
+      "id": "501",
+      "nome": "Google Authenticator",
+      "descricao": "Gera códigos 2FA simples e eficaz, aumentando a segurança das contas.",
+      "recomendacao": "Ótimo para quem quer uma solução básica e confiável de autenticação.",
+      "categoria": "Autenticador 2FA",
+      "link": "https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=pt_BR"
+    },
+    {
+      "id": "502",
+      "nome": "Authy",
+      "descricao": "Autenticador 2FA com backup na nuvem e sincronização entre dispositivos.",
+      "recomendacao": "Perfeito para quem usa múltiplos dispositivos e quer segurança com praticidade.",
+      "categoria": "Autenticador 2FA",
+      "link": "https://authy.com/"
+    },
+    {
+      "id": "503",
+      "nome": "Microsoft Authenticator",
+      "descricao": "Oferece códigos 2FA e login sem senha, especialmente para contas Microsoft.",
+      "recomendacao": "Excelente para usuários do ecossistema Microsoft.",
+      "categoria": "Autenticador 2FA",
+      "link": "https://www.microsoft.com/pt-br/security/mobile-authenticator-app"
+    },
+    {
+      "id": "504",
+      "nome": "LastPass Authenticator",
+      "descricao": "Autenticador da LastPass, integrado ao seu gerenciador de senhas.",
+      "recomendacao": "Ótimo se você já utiliza o LastPass, pela integração direta.",
+      "categoria": "Autenticador 2FA",
+      "link": "https://www.lastpass.com/pt-br/authenticator"
+    }
+  ]
+}

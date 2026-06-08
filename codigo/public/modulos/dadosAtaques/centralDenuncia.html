@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Central de Denúncias</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/dicas.css" />
+</head>
+
+<body>
+
+  <header id="header">
+    <div class="container-fluid">
+      <h1>INFORMANDO PARA PROTEGER</h1>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="/index.html">Página Inicial</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Páginas</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../dadosAtaques/dadosAtaques.html">Dados de Ataques</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="../dadosAtaques/centralDenuncia.html">Central de Denúncias</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="../dicas/exibDicas.html">Dicas para Proteção</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="../ferramentas/ferramentas.html">Ferramentas Recomendadas</a></li>
+                </ul>
+              </li>
+            </ul>
+            <!-- Área da direita -->
+            <div class="d-flex align-items-center gap-3">
+              <span class="navbar-text text-muted fw-semibold">
+                Navegue Seguro.
+              </span>
+              <a href="./modulos/sobre/sobre.html" class="btn btn-outline-secondary">
+                Sobre
+              </a>
+            </div>
+          </div>
+  </header>
+
+  <div class="container my-5">
+    <h1 id="titulo" class="mb-3"></h1>
+    <p id="descricao" class="mb-4"></p>
+
+    <div class="mb-5">
+      <h3 id="comoDenunciarTitulo"></h3>
+      <ol id="passosDenuncia" class="list-group list-group-numbered mt-2"></ol>
+    </div>
+
+    <div class="mb-5">
+      <h3>Links úteis</h3>
+      <ul id="linksUteis" class="list-group mt-2"></ul>
+    </div>
+
+    <div>
+      <h3 id="relatoTitulo"></h3>
+      <p id="relatoDescricao"></p>
+      <div class="mb-3">
+        <textarea id="campoRelato" class="form-control" rows="4" placeholder="Descreva seu relato aqui..."></textarea>
+      </div>
+      <button id="botaoRelato" class="btn btn-primary"></button>
+      <div id="relatosEnviados" class="mt-4">
+        <h5>Relatos enviados</h5>
+        <ul class="list-group" id="listaRelatos"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container-fluid">
+      <p>Todos os direitos reservados - Informar para proteger - Trabalho Interdisciplinar</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap e Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../assets/js/centralDenuncia.js"></script>
+  <script src="../../assets/js/admin.js"></script>
+
+</body>
+
+</html>

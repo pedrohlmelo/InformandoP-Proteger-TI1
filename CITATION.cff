@@ -1,0 +1,32 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Informando para Proteger
+authors:
+  - family-names: Caneschi
+    given-names: Pedro
+  - family-names: Melo
+    given-names: Pedro Henrique
+  - family-names: Antunes
+    given-names: Thayná
+  - family-names: Neva
+    given-names: Italo
+  - family-names: 
+    given-names: 
+  - family-names: 
+    given-names:
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Rivero
+    given-names: Ilo
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: 
+    given-names: 
+keywords:
+  - Privacidade
+  - Segurança
+  - Informação
+repository-code: https://github.com/ICEI-PUC-Minas-PPLCC-TI/atividade-01-privacidade-e-seguranca-digital.git
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2022-07-14
